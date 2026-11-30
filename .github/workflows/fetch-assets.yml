@@ -1,0 +1,21 @@
+name: Pull images and videos off Webflow
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/assets.txt", ".github/workflows/fetch-assets.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/fetch-assets.mjs
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Pull images and video links off Webflow"
+          git push

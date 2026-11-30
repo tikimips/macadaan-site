@@ -1,0 +1,167 @@
+/* macadaan.com, rebuilt from the live Webflow site (Nov 30 2026). Only rules the site uses. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-family:sans-serif;height:100%}
+body{margin:0;color:#333;background-color:#fff;min-height:100%;font-family:Arial,sans-serif;font-size:14px;line-height:20px}
+section{display:block}
+video{vertical-align:baseline;display:inline-block}
+a{background-color:transparent;text-decoration:underline}
+a:active,a:hover{outline:0}
+strong{font-weight:bold}
+img{border:0;vertical-align:middle;max-width:100%;display:inline-block}
+h1,h2,h3,h4,h5,h6{margin-bottom:10px;font-weight:bold}
+h1{margin-top:20px;font-size:38px;line-height:44px}
+h2{margin-top:20px;font-size:32px;line-height:36px}
+p{margin-top:0;margin-bottom:10px}
+blockquote{border-left:5px solid #e2e2e2;margin:0 0 10px;padding:10px 20px;font-size:18px;line-height:22px}
+.w-inline-block{max-width:100%;display:inline-block}
+.w-button{color:#fff;line-height:inherit;cursor:pointer;background-color:#3898ec;border:0;border-radius:0;padding:9px 15px;text-decoration:none;display:inline-block}
+.w-embed:before,.w-embed:after{content:" ";grid-area:1/1/2/2;display:table}
+.w-embed:after{clear:both}
+.w-container{max-width:940px;margin-left:auto;margin-right:auto}
+.w-container:before,.w-container:after{content:" ";grid-area:1/1/2/2;display:table}
+.w-container:after{clear:both}
+@media screen and (max-width:991px){.w-container{max-width:728px}}
+@media screen and (max-width:479px){.w-container{max-width:none}}
+.w-layout-hflex{flex-direction:row;align-items:flex-start;display:flex}
+.w-layout-blockcontainer{max-width:940px;margin-left:auto;margin-right:auto;display:block}
+@media screen and (max-width:991px){.w-layout-blockcontainer{max-width:728px}}
+@media screen and (max-width:767px){.w-layout-blockcontainer{max-width:none}}
+
+:root{--sys:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,"Fira Sans","Droid Sans","Helvetica Neue",sans-serif}
+.section{gap:16px;background-color:#fff;grid-template-rows:auto;grid-template-columns:1fr .25fr;grid-auto-columns:1fr;margin-top:77px;margin-left:26px;display:grid}
+.div-block{width:717px;margin-left:126px;margin-right:126px}
+.text-block{margin-top:17px;margin-bottom:31px;font-family:var(--sys);font-size:16px;font-weight:400;line-height:29px}
+.button,.button-2{color:#333;text-align:center;-webkit-text-stroke-color:white;text-transform:capitalize;background-color:rgba(56,152,236,0);border:1.5px solid #000;border-radius:8px;width:auto;height:43px;margin-left:0;margin-right:17px;padding-right:15px;font-family:var(--sys);font-size:11.5px;font-weight:500;line-height:25px;position:static}
+.body{background-color:#fff}
+.content-rhs{width:500px;margin-top:-26px;margin-left:-12px}
+.section-8{gap:16px;grid-template-rows:auto;grid-template-columns:1fr 1fr;grid-auto-columns:1fr;align-items:center;min-height:100vh;margin-top:-46px;display:grid}
+.myspace-logo{text-align:left;width:112px;height:auto;margin-top:128px;margin-bottom:31px}
+.media-lhs{text-align:center;width:auto;margin-top:117px}
+.paragraph{margin-top:10px;margin-bottom:0;font-family:var(--sys);font-weight:400;line-height:23px}
+.paragraph-2{margin-top:-6px;font-family:var(--sys)}
+.flex-block{letter-spacing:0;width:500px;max-width:500px;margin-top:31px;padding-left:0;padding-right:0}
+.image-6{width:140px;margin-right:14px}
+.paragraph-3{width:330px;margin-left:12px;padding-right:0;font-family:var(--sys)}
+.paragraph-4{width:330px;margin-left:12px;padding-left:0;font-family:Inter,sans-serif}
+.testimonial-stack-2{border-bottom:1px solid #e4ebf3;padding:80px 30px;position:relative}
+.container-3{width:100%;max-width:940px;margin-left:auto;margin-right:auto}
+.flex-block-3{flex-direction:column;width:651px;margin-top:0}
+.image-10{margin-top:15px;margin-left:15px;margin-right:15px}
+.link-block{margin-top:42px;position:fixed}
+.flex-block-4{margin-top:31px}
+.portfolio{margin-top:46px}
+.div-block-8{border-radius:11px;overflow:hidden}
+.paragraph-6{width:650px;min-width:0;margin-top:12px;font-family:var(--sys);font-size:16px;line-height:25px}
+.link,.link-5,.link-6,.link-7{color:#000;font-weight:400;text-decoration:none}
+.image-12{margin-top:5px}
+.flex-block-5{align-items:center;width:40vw;margin-top:28px}
+.quote{color:#858585;margin-top:48px;margin-left:26px;font-family:Lora,sans-serif;font-size:22px;line-height:35px}
+.text-block-5{width:auto;margin-top:39px;font-family:var(--sys);line-height:24px}
+.meta-video{min-width:500px;margin-top:31px;margin-bottom:18px;margin-left:0}
+.image-17{width:624px;margin:104px 9px 86px}
+.flex-block-7{flex-wrap:nowrap;width:500px;min-width:auto;max-width:500px;margin-bottom:30px}
+.image-21{width:150px;margin-right:31px}
+.image-22{width:140px;margin-right:31px}
+.image-23{width:155px;margin-right:31px}
+.image-24{width:150px;margin-right:31px}
+.html-embed-6{border-radius:0;min-width:1000px;margin-top:70px;margin-left:-176px}
+.image-25{width:150px}
+.image-26{width:150px;max-width:100%}
+.image-27{width:125px}
+.image-28{width:190px}
+.container-5{height:200px;margin-bottom:87px}
+.paragraph-8{margin-top:2px;margin-left:11px;font-family:Inter,sans-serif;font-size:15px;font-weight:700}
+.flex-block-8{margin-top:31px}
+.image-30,.image-31{margin-top:-9px}
+.image-32{margin-top:-9px;margin-bottom:11px}
+.flex-block-9,.flex-block-10{margin-top:31px}
+.flex-block-11{margin-top:31px;margin-bottom:-12px}
+.site-title{color:#f1770c;text-transform:none;width:775px;margin-top:31px;margin-bottom:0;font-family:Ubuntu,Helvetica,sans-serif;font-size:40px;font-weight:700;line-height:52px}
+.primary-heading,.primary-heading-2{color:#2c2c2c;text-transform:none;margin-top:0;margin-bottom:0;font-family:"Istok Web",sans-serif;font-size:24px;font-weight:700;line-height:24px}
+.home-body-copy{box-sizing:content-box;object-fit:none;width:100%;min-width:100%;height:auto;min-height:auto;margin-top:23px;margin-bottom:0;font-family:Inter,sans-serif;font-size:16px;line-height:25px;overflow:visible}
+.heading-7-7{color:#2c2c2c;margin-top:18px;font-family:"Istok Web",sans-serif;font-size:30px;line-height:40px}
+.tig-video-true{flex:0 1 auto;align-self:auto;width:auto;min-width:800px;margin-top:62px;margin-left:-66px;margin-right:-36px;position:static}
+.image-16-tig{width:300px;margin-top:112px;margin-bottom:31px}
+.tig-video-tr{flex:0 1 auto;align-self:auto;width:auto;min-width:700px;margin-top:100px;margin-left:-24px;margin-right:-36px;position:static}
+.quote-2-mobile{color:#858585;margin-top:-13px;margin-left:26px;font-family:Lora,sans-serif;font-size:22px;line-height:35px}
+.image-38{border-radius:15px;width:650px;margin-top:31px}
+.image-39{width:650px;margin-top:31px}
+.paragraph-10{width:650px;margin-top:31px;margin-bottom:0;font-family:var(--sys);font-size:16px;font-weight:400;line-height:25px}
+.case-study{letter-spacing:1px;background-color:transparent;font-family:Inter,sans-serif;font-size:11px;font-weight:700;text-decoration:none}
+.case-study-link{color:#000;font-family:"Istok Web",sans-serif;font-size:12px;text-decoration:none}
+.div-block-10{position:relative}
+.image-46{opacity:0}
+.hover-img{opacity:0;display:block;position:absolute;transition:opacity .2s}
+.og-img{position:absolute}
+.div-block-10:hover .hover-img{opacity:1}
+.image-47{border-radius:15px;width:650px;margin-top:31px}
+.image-52{width:20px;margin-right:7px}
+.flex-block-14,.flex-block-15,.flex-block-16,.flex-block-17{margin-top:31px}
+.div-block-12{background-color:#3a3a3a;width:650px;height:1.5px;margin-top:31px;margin-bottom:31px}
+.bold-text{width:775px;min-width:auto;max-width:100%;line-height:40px}
+.prim-sub{color:#929292;letter-spacing:.5px;text-transform:capitalize;margin-top:31px;font-family:"Istok Web",sans-serif;font-size:16px;font-weight:700;line-height:38px}
+.image-53{margin-right:7px}
+.w-lightbox{cursor:zoom-in}
+/* "Available on request" page standing in for the old password-protected /disney page */
+.request-wrap{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px;box-sizing:border-box;text-align:center;font-family:var(--sys)}
+.request-wrap h1{font-family:"Istok Web",sans-serif;color:#2c2c2c;font-size:30px;line-height:40px}
+.request-wrap p{font-size:16px;line-height:25px}
+
+/* grid placement from Webflow */
+#w-node-_3a551e67-52ab-a5a8-08a1-a36c1cefb42a-0582b8f7,#w-node-_3a551e67-52ab-a5a8-08a1-a36c1cefb42a-75d21f18,#w-node-_3a551e67-52ab-a5a8-08a1-a36c1cefb42a-fced283f,#w-node-_3a551e67-52ab-a5a8-08a1-a36c1cefb42a-4452e27b{grid-area:span 1/span 1/span 1/span 1}
+#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-0582b8f7,#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-75d21f18,#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-fced283f,#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-4452e27b{grid-area:span 1/span 1/span 1/span 1;place-self:start center}
+#w-node-_44da5988-3f73-e9f6-b850-bfe0a052a548-75d21f18,#w-node-_44da5988-3f73-e9f6-b850-bfe0a052a548-fced283f,#w-node-_44da5988-3f73-e9f6-b850-bfe0a052a548-4452e27b{justify-self:center}
+@media screen and (max-width:991px){
+#w-node-_56c7c62e-cc5f-e8a7-1630-226118c0d6d6-5ca7c544{grid-area:span 1/span 2/span 1/span 2}
+.container-3{max-width:728px}}
+@media screen and (max-width:767px){.testimonial-stack-2{padding:60px 15px}.home-body-copy{width:100%;min-width:100%}}
+@media screen and (max-width:479px){
+#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-0582b8f7,#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-75d21f18,#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-fced283f,#w-node-_77de0a50-6543-2753-4935-4c4d015901b9-4452e27b{grid-area:span 1/span 1/span 1/span 1;place-self:center}
+.section{column-gap:0;grid-template-columns:.9fr}
+.div-block{width:90vw;margin-left:-10px;margin-right:0;overflow:hidden}
+.text-block{font-size:16px;font-weight:400;line-height:29px}
+.button,.button-2{color:#000;width:auto;height:41px;margin-left:0;margin-right:16px;padding-top:9.5px;padding-left:15px;padding-right:15px;font-size:15px;line-height:2.75svh}
+.content-rhs{width:90vw;margin-top:-143px;margin-left:10px}
+.section-8{width:90vw;margin-left:8px;margin-right:8px;display:block}
+.myspace-logo{width:28vw;margin-top:161px;margin-left:0;margin-right:0}
+.media-lhs{width:90vw;margin-top:-6px}
+.paragraph{color:#353535;letter-spacing:.1px;width:90vw;margin-top:10px;margin-bottom:10px;margin-left:0;font-size:17px;line-height:24px}
+.paragraph-2{color:#353535;letter-spacing:.1px;width:90vw;margin-left:0;font-size:17px;line-height:24px}
+.flex-block{width:90vw;max-width:none}
+.image-6{width:38%;margin-left:0}
+.paragraph-3{color:#353535;width:60%;max-width:100%;margin-bottom:0;margin-left:0;margin-right:0;font-size:15px;line-height:22px}
+.paragraph-4{color:#505050;width:60%;max-width:100%;margin-bottom:0;margin-left:0;margin-right:14px;line-height:22px}
+.container-3{max-width:none}
+.flex-block-3{justify-content:center;align-items:center;width:95vw;overflow:hidden}
+.flex-block-4{justify-content:flex-start}
+.portfolio{margin-top:46px}
+.div-block-8{overflow:hidden}
+.quote{align-self:stretch;margin-top:54px;margin-left:7px;font-size:20px;line-height:30px}
+.text-block-5{color:#353535;letter-spacing:.1px;font-size:17px;line-height:28px}
+.meta-video{width:auto;min-width:208%;margin-left:-6px;margin-right:-3px}
+.image-17{margin-top:109px;margin-bottom:0}
+.flex-block-7{width:90vw}
+.image-21,.image-22{width:170px;margin-right:21px}
+.image-23,.image-24{width:200px;margin-right:21px}
+.html-embed-6{min-width:185vw;margin-top:109px;margin-left:3px}
+.image-25{width:170px}
+.image-26{width:180px}
+.image-27{width:160px}
+.image-28{width:200px}
+.container-5{margin-bottom:26px}
+.image-29{margin-right:10px}
+.paragraph-7{text-transform:capitalize;font-family:Inter,sans-serif;font-size:20px;font-weight:700}
+.paragraph-8{align-self:auto;margin-top:11px;margin-left:1px;font-size:16px}
+.flex-block-8{align-items:center;height:30px;margin-top:32px}
+.image-30,.image-31,.image-32{margin-top:-11px;margin-right:14px}
+.site-title{text-transform:none;width:400px;font-size:35px;line-height:45px}
+.primary-heading{line-height:30px}
+.home-body-copy{width:auto;font-size:17px;line-height:23px}
+.heading-7-7{width:90vw;margin-top:0;margin-left:0;font-size:25px;line-height:33px}
+.tig-video-true{width:auto;min-width:700px;margin-top:109px;margin-left:-6px;margin-right:-3px}
+.image-16-tig{margin-top:161px}
+.tig-video-tr{width:auto;min-width:700px;margin-top:109px;margin-left:-6px;margin-right:-3px}
+.quote-2-mobile{align-self:stretch;margin-top:-15px;margin-left:7px;font-size:20px;line-height:30px}
+.paragraph-10{width:auto}
+.bold-text{width:400px;min-width:0;max-width:none}
+.prim-sub{font-size:18.5px;line-height:36px}}
